@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Firecrawl__firecrawl_scrape",
+      "mcp__Firecrawl__firecrawl_search",
+      "mcp__github__pull_request_read",
+      "mcp__Firecrawl__alexandria_library_search",
+      "mcp__github__actions_list",
+      "mcp__claude-code-remote__check_repo_access",
+      "mcp__Claude_Docs__read",
+      "mcp__Claude_Docs__guide",
+      "mcp__github__list_pull_requests",
+      "mcp__claude-code-remote__list_repos",
+      "mcp__claude-code-remote__list_triggers",
+      "mcp__claude-code-remote__get_trigger",
+      "mcp__claude-code-remote__list_sessions",
+      "mcp__claude-code-remote__list_events"
+    ]
+  }
+}
